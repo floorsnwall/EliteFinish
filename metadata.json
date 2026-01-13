@@ -1,0 +1,8 @@
+
+{
+  "name": "Elite Finish",
+  "description": "Elite Finish provides premium Luxury Finish and Handyman Services, specializing in high-end painting, cabinet refinishing, and expert home repairs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
